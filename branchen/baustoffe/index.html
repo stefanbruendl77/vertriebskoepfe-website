@@ -128,6 +128,21 @@
     header.nav{top:64px}
   }
 </style>
+<style id="v6-kopf">
+  /* Einheitlicher Auftritt nach Version 6 (27.11.2026): Kopfzeile, Überschriften, Labels */
+  body header.nav .wrap{max-width:1440px}
+  body header.nav .mark-rahmen{padding:6px}
+  body header.nav .mark-rahmen .mark{width:44px;height:44px}
+  body header.nav .wordmark{font-size:1.3rem}
+  body header.nav .wordmark small{font-size:.78rem;white-space:nowrap}
+  body .nav-links{gap:26px}
+  body .nav-links a{font-size:1.02rem}
+  body .nav-links .btn{padding:14px 22px}
+  @media (min-width:1120px) and (max-width:1279px){body .nav-links{gap:16px}body .nav-links a{font-size:.95rem}}
+  main h1,main h2{font-weight:700}
+  main .eyebrow{letter-spacing:0;text-transform:none;font-size:var(--fs-2)}
+  @media (max-width:760px){main table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}}
+</style>
 </head>
 <body>
 <style>
@@ -266,13 +281,13 @@
      aus dem Farbwechsel heraus, sie steht immer auf Navy. */
   .mark{
     width:34px;height:34px;flex:none;
-    background:url("img/signet-navy.svg") center/contain no-repeat;
+    background:url("/img/signet-navy.svg") center/contain no-repeat;
   }
-  :root[data-theme="dark"] .mark:not(.invert),:root:not([data-theme="light"]) .mark:not(.invert){background-image:url("img/signet-petrol.svg")}
-  @media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .mark:not(.invert){background-image:url("img/signet-navy.svg")}}
+  :root[data-theme="dark"] .mark:not(.invert),:root:not([data-theme="light"]) .mark:not(.invert){background-image:url("/img/signet-petrol.svg")}
+  @media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .mark:not(.invert){background-image:url("/img/signet-navy.svg")}}
   /* Fusszeile: weisse Fassung ohne Flaeche, deshalb etwas groesser.
      Bleibt unter 48 px und damit die kleine Fassung. */
-  .mark.invert{width:40px;height:40px;background-image:url("img/signet-weiss.svg")}
+  .mark.invert{width:40px;height:40px;background-image:url("/img/signet-weiss.svg")}
   .wordmark{
     font-family:"Source Serif 4","Source Serif Fallback",Georgia,serif;font-weight:600;font-size:var(--fs-3);line-height:1.1;
     letter-spacing:.075em;text-transform:uppercase;
@@ -817,7 +832,7 @@
 <g font-family="Libre Franklin, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.5" fill="#5FD3C4"><text x="20" y="30">WERK · FACHHANDEL · BAUSTELLE</text><text x="20" y="52">ROHBAU</text></g>
 </svg></div><figure class="portrait"><img src="/img/stefan-bruendl-800.jpg" width="118" height="148" alt="Stefan Bründl"><figcaption><b>Stefan Bründl</b>20 Jahre Vertrieb · sitzt in Hamburg</figcaption></figure></div>
     </div>
-    <ul class="hero-fakten"><li><b>347</b>offene Vertriebsstellen rund um Baustoffe<small>bundesweit, ohne Zeitarbeit und Vermittler</small></li><li><b>79 %</b>davon seit mehr als vier Wochen online<small>gute Leute sind hier schnell vergeben</small></li><li><b>+10,8 %</b>mehr genehmigte Wohnungen 2025<small>Statistisches Bundesamt, nach Jahren des Rückgangs</small></li></ul>
+    <ul class="hero-fakten"><li><b>351</b>offene Vertriebsstellen rund um Baustoffe<small>bundesweit, ohne Zeitarbeit und Vermittler</small></li><li><b>72 %</b>davon seit mehr als vier Wochen online<small>gute Leute sind hier schnell vergeben</small></li><li><b>+10,8 %</b>mehr genehmigte Wohnungen 2025<small>Statistisches Bundesamt, nach Jahren des Rückgangs</small></li></ul>
   </div>
 </section>
 
@@ -838,7 +853,7 @@
       <div>
         <p class="nr">Über wen verkauft wird</p>
         <h3>Der Fachhandel sitzt dazwischen</h3>
-        <p>Viele Hersteller liefern über den Baustoff-Fachhandel. Große Verbünde bündeln dort die Einkaufsmacht: hagebau zählt rund 350 Gesellschafter mit mehr als 1.500 Standorten. Auch die Händler selbst suchen Verkäufer. STARK Deutschland allein hat gerade 91 Vertriebsstellen ausgeschrieben.</p>
+        <p>Viele Hersteller liefern über den Baustoff-Fachhandel. Große Verbünde bündeln dort die Einkaufsmacht: hagebau zählt rund 350 Gesellschafter mit mehr als 1.500 Standorten. Auch die Händler selbst suchen Verkäufer. STARK Deutschland allein hat gerade 88 Vertriebsstellen ausgeschrieben.</p>
         <p class="folge"><b>Für die Besetzung:</b> Sie konkurrieren um dieselben Leute mit dem Handel, an den Sie liefern.</p>
       </div>
       <div>
@@ -866,7 +881,7 @@
         <p class="folge"><b>Für die Besetzung:</b> Koppeln Sie den Bonus an Deckungsbeitrag und Objektgewinne. Das zieht die richtigen Bewerber an.</p>
       </div>
     </div>
-    <p class="quelle">Marktzahlen: <a href="https://www.arbeitsagentur.de/jobsuche/suche?angebotsart=1&amp;was=Vertrieb%20Baustoffe" rel="noopener">Jobbörse der Bundesagentur für Arbeit</a>, Suchbegriff „Vertrieb Baustoffe“, Stand 23. November 2026 · Baugenehmigungen: <a href="https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/02/PD26_052_3111.html" rel="noopener">Destatis, Februar 2026</a> und <a href="https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_402_3111.html" rel="noopener">November 2026</a> · Produktion: <a href="https://www.deutsche-handwerks-zeitung.de/baustoffbranche-erstes-wachstum-nach-3-krisenjahren-374724/" rel="noopener">Deutsche Handwerks Zeitung nach Angaben des BBS, Februar 2026</a> · Fachhandel: <a href="https://hagebau.com/unternehmen" rel="noopener">hagebau</a> · Messe: <a href="https://bau-muenchen.com/en/trade-fair/" rel="noopener">BAU München</a> · Übrige Angaben: Einordnung aus der Besetzungspraxis</p>
+    <p class="quelle">Marktzahlen: <a href="https://www.arbeitsagentur.de/jobsuche/suche?angebotsart=1&amp;was=Vertrieb%20Baustoffe" rel="noopener">Jobbörse der Bundesagentur für Arbeit</a>, Suchbegriff „Vertrieb Baustoffe“, Stand 7. Dezember 2026 · Baugenehmigungen: <a href="https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/02/PD26_052_3111.html" rel="noopener">Destatis, Februar 2026</a> und <a href="https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_402_3111.html" rel="noopener">November 2026</a> · Produktion: <a href="https://www.deutsche-handwerks-zeitung.de/baustoffbranche-erstes-wachstum-nach-3-krisenjahren-374724/" rel="noopener">Deutsche Handwerks Zeitung nach Angaben des BBS, Februar 2026</a> · Fachhandel: <a href="https://hagebau.com/unternehmen" rel="noopener">hagebau</a> · Messe: <a href="https://bau-muenchen.com/en/trade-fair/" rel="noopener">BAU München</a> · Übrige Angaben: Einordnung aus der Besetzungspraxis</p>
   </div>
 </section>
 
@@ -901,7 +916,7 @@
 <section class="raum-eng">
   <div class="wrap">
     <p class="eyebrow">Weitere Branchen und Regionen</p>
-    <ul class="linkliste"><li><a href="/branchen/sanitaer-heizung-klima/">Sanitär, Heizung, Klima</a></li><li><a href="/branchen/maschinenbau/">Maschinenbau</a></li><li><a href="/branchen/logistik/">Logistik und Spedition</a></li><li><a href="/branchen/elektrotechnik/">Elektrotechnik und Automatisierung</a></li><li><a href="/regionen/hamburg/">Hamburg und der Norden</a></li><li><a href="/regionen/bremen/">Bremen</a></li><li><a href="/regionen/hannover/">Hannover</a></li><li><a href="/regionen/osnabrueck/">Osnabrück</a></li><li><a href="/regionen/oldenburg/">Oldenburg</a></li></ul>
+    <ul class="linkliste"><li><a href="/branchen/sanitaer-heizung-klima/">Sanitär, Heizung, Klima</a></li><li><a href="/branchen/maschinenbau/">Maschinenbau</a></li><li><a href="/branchen/logistik/">Logistik und Spedition</a></li><li><a href="/branchen/elektrotechnik/">Elektrotechnik und Automatisierung</a></li><li><a href="/regionen/hamburg/">Hamburg und der Norden</a></li><li><a href="/regionen/bremen/">Bremen</a></li><li><a href="/regionen/hannover/">Hannover</a></li><li><a href="/regionen/osnabrueck/">Osnabrück</a></li><li><a href="/regionen/oldenburg/">Oldenburg</a></li><li><a href="/branchen/medizintechnik/">Medizintechnik</a></li><li><a href="/branchen/software-mittelstand/">Software für den Mittelstand</a></li><li><a href="/regionen/kiel/">Kiel</a></li><li><a href="/regionen/braunschweig/">Braunschweig</a></li></ul>
     <p class="eyebrow" style="margin-top:26px">Werkzeuge und Wissen</p>
     <ul class="linkliste"><li><a href="/besetzung/">So läuft eine Besetzung</a></li><li><a href="/vakanzdiagnose/">Vakanzdiagnose</a></li><li><a href="/besetzungscheck/">Besetzungscheck</a></li><li><a href="/wissen/besetzungsdauer-vertrieb/">Besetzungsdauer im Vertrieb</a></li><li><a href="/wissen/vertriebsleiter-finden/">Vertriebsleiter finden</a></li><li><a href="/einarbeitung/">Einarbeitung: die ersten 90 Tage</a></li><li><a href="/wissen/fehlbesetzung-vertrieb/">Fehlbesetzung im Vertrieb vermeiden</a></li></ul>
   </div>
@@ -947,8 +962,8 @@
   </div>
   <div class="wrap" style="padding-top:22px;margin-top:22px;border-top:1px solid rgba(231,237,243,.14);font-size:var(--fs-1);line-height:2">
     <span style="color:var(--on-navy-mute);margin-right:14px">Rollen</span><a href="/vertriebsleiter/">Vertriebsleiter</a><a href="/key-account-manager/">Key Account Manager</a><a href="/gebietsverkaufsleiter/">Gebietsverkaufsleiter</a>
-    <span style="color:var(--on-navy-mute);margin:0 14px 0 8px">Branchen</span><a href="/branchen/maschinenbau/">Maschinenbau</a><a href="/branchen/logistik/">Logistik</a><a href="/branchen/elektrotechnik/">Elektrotechnik</a><a href="/branchen/sanitaer-heizung-klima/">SHK</a><a href="/branchen/baustoffe/">Baustoffe</a>
-    <span style="color:var(--on-navy-mute);margin:0 14px 0 8px">Regionen</span><a href="/regionen/hamburg/">Hamburg</a><a href="/regionen/bremen/">Bremen</a><a href="/regionen/hannover/">Hannover</a><a href="/regionen/osnabrueck/">Osnabrück</a><a href="/regionen/oldenburg/">Oldenburg</a>
+    <span style="color:var(--on-navy-mute);margin:0 14px 0 8px">Branchen</span><a href="/branchen/maschinenbau/">Maschinenbau</a><a href="/branchen/logistik/">Logistik</a><a href="/branchen/elektrotechnik/">Elektrotechnik</a><a href="/branchen/sanitaer-heizung-klima/">SHK</a><a href="/branchen/baustoffe/">Baustoffe</a><a href="/branchen/medizintechnik/">Medizintechnik</a><a href="/branchen/software-mittelstand/">Software</a>
+    <span style="color:var(--on-navy-mute);margin:0 14px 0 8px">Regionen</span><a href="/regionen/hamburg/">Hamburg</a><a href="/regionen/bremen/">Bremen</a><a href="/regionen/hannover/">Hannover</a><a href="/regionen/osnabrueck/">Osnabrück</a><a href="/regionen/oldenburg/">Oldenburg</a><a href="/regionen/kiel/">Kiel</a><a href="/regionen/braunschweig/">Braunschweig</a>
   </div>
 </footer>
 

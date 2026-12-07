@@ -128,6 +128,21 @@
     header.nav{top:64px}
   }
 </style>
+<style id="v6-kopf">
+  /* Einheitlicher Auftritt nach Version 6 (27.11.2026): Kopfzeile, Überschriften, Labels */
+  body header.nav .wrap{max-width:1440px}
+  body header.nav .mark-rahmen{padding:6px}
+  body header.nav .mark-rahmen .mark{width:44px;height:44px}
+  body header.nav .wordmark{font-size:1.3rem}
+  body header.nav .wordmark small{font-size:.78rem;white-space:nowrap}
+  body .nav-links{gap:26px}
+  body .nav-links a{font-size:1.02rem}
+  body .nav-links .btn{padding:14px 22px}
+  @media (min-width:1120px) and (max-width:1279px){body .nav-links{gap:16px}body .nav-links a{font-size:.95rem}}
+  main h1,main h2{font-weight:700}
+  main .eyebrow{letter-spacing:0;text-transform:none;font-size:var(--fs-2)}
+  @media (max-width:760px){main table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}}
+</style>
 </head>
 <body>
 <style>
@@ -266,13 +281,13 @@
      aus dem Farbwechsel heraus, sie steht immer auf Navy. */
   .mark{
     width:34px;height:34px;flex:none;
-    background:url("img/signet-navy.svg") center/contain no-repeat;
+    background:url("/img/signet-navy.svg") center/contain no-repeat;
   }
-  :root[data-theme="dark"] .mark:not(.invert),:root:not([data-theme="light"]) .mark:not(.invert){background-image:url("img/signet-petrol.svg")}
-  @media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .mark:not(.invert){background-image:url("img/signet-navy.svg")}}
+  :root[data-theme="dark"] .mark:not(.invert),:root:not([data-theme="light"]) .mark:not(.invert){background-image:url("/img/signet-petrol.svg")}
+  @media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .mark:not(.invert){background-image:url("/img/signet-navy.svg")}}
   /* Fusszeile: weisse Fassung ohne Flaeche, deshalb etwas groesser.
      Bleibt unter 48 px und damit die kleine Fassung. */
-  .mark.invert{width:40px;height:40px;background-image:url("img/signet-weiss.svg")}
+  .mark.invert{width:40px;height:40px;background-image:url("/img/signet-weiss.svg")}
   .wordmark{
     font-family:"Source Serif 4","Source Serif Fallback",Georgia,serif;font-weight:600;font-size:var(--fs-3);line-height:1.1;
     letter-spacing:.075em;text-transform:uppercase;
@@ -818,7 +833,7 @@
 <g font-family="Libre Franklin, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.5" fill="#5FD3C4"><text x="540" y="30" text-anchor="end">53° 08′ N · 8° 13′ O</text></g>
 </svg></div><figure class="portrait"><img src="/img/stefan-bruendl-800.jpg" width="118" height="148" alt="Stefan Bründl"><figcaption><b>Stefan Bründl</b>20 Jahre Vertrieb · sitzt in Hamburg</figcaption></figure></div>
     </div>
-    <ul class="hero-fakten"><li><b>86</b>offene Vertriebsstellen in der Stadt Oldenburg<small>597 im Umkreis von 50 km, ohne Zeitarbeit</small></li><li><b>69 %</b>davon seit mehr als vier Wochen online<small>im Umkreis von 50 km</small></li><li><b>Bremen</b>stellt im selben Umkreis 253 Anzeigen<small>dreimal so viele wie Oldenburg selbst</small></li></ul>
+    <ul class="hero-fakten"><li><b>84</b>offene Vertriebsstellen in der Stadt Oldenburg<small>578 im Umkreis von 50 km, ohne Zeitarbeit</small></li><li><b>68 %</b>davon seit mehr als vier Wochen online<small>im Umkreis von 50 km</small></li><li><b>Bremen</b>stellt im selben Umkreis 253 Anzeigen<small>dreimal so viele wie Oldenburg selbst</small></li></ul>
   </div>
 </section>
 
@@ -857,7 +872,7 @@
       <div>
         <p class="nr">Der Markt in Zahlen</p>
         <h3>Klein in der Stadt, groß im Umkreis</h3>
-        <p>In Oldenburg selbst stehen 86 Vertriebsanzeigen, im Umkreis von 50 km sind es 597. Davon sucht der Handel am meisten (169), dann Beratung (60) und Maschinenbau (45).</p>
+        <p>In Oldenburg selbst stehen 84 Vertriebsanzeigen, im Umkreis von 50 km sind es 578. Davon sucht der Handel am meisten (159), dann Beratung (63) und Maschinenbau (52).</p>
         <p class="folge"><b>Für die Besetzung:</b> Bewerber aus Bremen haben die größere Auswahl vor der Haustür. Ihr Angebot muss den Weg nach Oldenburg wert sein.</p>
       </div>
       <div>
@@ -867,7 +882,7 @@
         <p class="folge"><b>Für die Besetzung:</b> Wer gern in der Stadt wohnt und aufs Land fährt, ist hier richtig. Klären Sie Homeoffice und Reisetage vor dem ersten Gespräch.</p>
       </div>
     </div>
-    <p class="quelle">Marktzahlen: <a href="https://www.arbeitsagentur.de/jobsuche/suche?angebotsart=1&amp;was=Vertrieb&amp;wo=Oldenburg&amp;umkreis=50" rel="noopener">Jobbörse der Bundesagentur für Arbeit</a>, Umkreis 50 km um Oldenburg, Stand 23. November 2026 · Wirtschaft: <a href="https://www.ihk.de/oldenburg/geschaeftsfelder/unsereregion/regionalreports/stadt-oldenburg-report-3297658" rel="noopener">IHK Oldenburg, Regionalreport 2026</a> · Unternehmen: <a href="https://ewe.com/en/ewe-group/company" rel="noopener">EWE</a>, <a href="https://www.cewe-group.com/en/about-us/corporate-group/the-company.html" rel="noopener">CEWE</a>, <a href="https://www.olb.de/impressum" rel="noopener">OLB</a>, <a href="https://www.hannovermesse.de/aussteller/btc-business-technology-consulting/N1522891" rel="noopener">BTC</a>, <a href="https://bigdutchman.com/en/company/" rel="noopener">Big Dutchman</a> · Agrarregion: <a href="https://www.bpb.de/themen/stadt-land/laendliche-raeume/334150/agrarische-intensivgebiete/" rel="noopener">bpb</a> · Übrige Angaben: Einordnung aus der Besetzungspraxis</p>
+    <p class="quelle">Marktzahlen: <a href="https://www.arbeitsagentur.de/jobsuche/suche?angebotsart=1&amp;was=Vertrieb&amp;wo=Oldenburg&amp;umkreis=50" rel="noopener">Jobbörse der Bundesagentur für Arbeit</a>, Umkreis 50 km um Oldenburg, Stand 7. Dezember 2026 · Wirtschaft: <a href="https://www.ihk.de/oldenburg/geschaeftsfelder/unsereregion/regionalreports/stadt-oldenburg-report-3297658" rel="noopener">IHK Oldenburg, Regionalreport 2026</a> · Unternehmen: <a href="https://ewe.com/en/ewe-group/company" rel="noopener">EWE</a>, <a href="https://www.cewe-group.com/en/about-us/corporate-group/the-company.html" rel="noopener">CEWE</a>, <a href="https://www.olb.de/impressum" rel="noopener">OLB</a>, <a href="https://www.hannovermesse.de/aussteller/btc-business-technology-consulting/N1522891" rel="noopener">BTC</a>, <a href="https://bigdutchman.com/en/company/" rel="noopener">Big Dutchman</a> · Agrarregion: <a href="https://www.bpb.de/themen/stadt-land/laendliche-raeume/334150/agrarische-intensivgebiete/" rel="noopener">bpb</a> · Übrige Angaben: Einordnung aus der Besetzungspraxis</p>
   </div>
 </section>
 
@@ -891,7 +906,7 @@
 <section class="raum-eng">
   <div class="wrap">
     <p class="eyebrow">Weitere Branchen und Regionen</p>
-    <ul class="linkliste"><li><a href="/regionen/bremen/">Bremen</a></li><li><a href="/regionen/osnabrueck/">Osnabrück</a></li><li><a href="/regionen/hamburg/">Hamburg und der Norden</a></li><li><a href="/regionen/hannover/">Hannover</a></li><li><a href="/branchen/elektrotechnik/">Elektrotechnik und Automatisierung</a></li><li><a href="/branchen/maschinenbau/">Maschinenbau</a></li><li><a href="/branchen/logistik/">Logistik und Spedition</a></li><li><a href="/branchen/sanitaer-heizung-klima/">Sanitär, Heizung, Klima</a></li><li><a href="/branchen/baustoffe/">Baustoffe</a></li></ul>
+    <ul class="linkliste"><li><a href="/regionen/bremen/">Bremen</a></li><li><a href="/regionen/osnabrueck/">Osnabrück</a></li><li><a href="/regionen/hamburg/">Hamburg und der Norden</a></li><li><a href="/regionen/hannover/">Hannover</a></li><li><a href="/branchen/elektrotechnik/">Elektrotechnik und Automatisierung</a></li><li><a href="/branchen/maschinenbau/">Maschinenbau</a></li><li><a href="/branchen/logistik/">Logistik und Spedition</a></li><li><a href="/branchen/sanitaer-heizung-klima/">Sanitär, Heizung, Klima</a></li><li><a href="/branchen/baustoffe/">Baustoffe</a></li><li><a href="/regionen/kiel/">Kiel</a></li><li><a href="/regionen/braunschweig/">Braunschweig</a></li><li><a href="/branchen/medizintechnik/">Medizintechnik</a></li><li><a href="/branchen/software-mittelstand/">Software für den Mittelstand</a></li></ul>
     <p class="eyebrow" style="margin-top:26px">Werkzeuge und Wissen</p>
     <ul class="linkliste"><li><a href="/besetzung/">So läuft eine Besetzung</a></li><li><a href="/besetzungscheck/">Besetzungscheck</a></li><li><a href="/gebietsverkaufsleiter/">Gebietsverkaufsleiter besetzen</a></li><li><a href="/wissen/was-kostet-eine-unbesetzte-vertriebsstelle/">Was kostet eine unbesetzte Vertriebsstelle?</a></li><li><a href="/wissen/besetzungsdauer-vertrieb/">Besetzungsdauer im Vertrieb</a></li><li><a href="/einarbeitung/">Einarbeitung: die ersten 90 Tage</a></li><li><a href="/wissen/fehlbesetzung-vertrieb/">Fehlbesetzung im Vertrieb vermeiden</a></li></ul>
   </div>
@@ -937,8 +952,8 @@
   </div>
   <div class="wrap" style="padding-top:22px;margin-top:22px;border-top:1px solid rgba(231,237,243,.14);font-size:var(--fs-1);line-height:2">
     <span style="color:var(--on-navy-mute);margin-right:14px">Rollen</span><a href="/vertriebsleiter/">Vertriebsleiter</a><a href="/key-account-manager/">Key Account Manager</a><a href="/gebietsverkaufsleiter/">Gebietsverkaufsleiter</a>
-    <span style="color:var(--on-navy-mute);margin:0 14px 0 8px">Branchen</span><a href="/branchen/maschinenbau/">Maschinenbau</a><a href="/branchen/logistik/">Logistik</a><a href="/branchen/elektrotechnik/">Elektrotechnik</a><a href="/branchen/sanitaer-heizung-klima/">SHK</a><a href="/branchen/baustoffe/">Baustoffe</a>
-    <span style="color:var(--on-navy-mute);margin:0 14px 0 8px">Regionen</span><a href="/regionen/hamburg/">Hamburg</a><a href="/regionen/bremen/">Bremen</a><a href="/regionen/hannover/">Hannover</a><a href="/regionen/osnabrueck/">Osnabrück</a><a href="/regionen/oldenburg/">Oldenburg</a>
+    <span style="color:var(--on-navy-mute);margin:0 14px 0 8px">Branchen</span><a href="/branchen/maschinenbau/">Maschinenbau</a><a href="/branchen/logistik/">Logistik</a><a href="/branchen/elektrotechnik/">Elektrotechnik</a><a href="/branchen/sanitaer-heizung-klima/">SHK</a><a href="/branchen/baustoffe/">Baustoffe</a><a href="/branchen/medizintechnik/">Medizintechnik</a><a href="/branchen/software-mittelstand/">Software</a>
+    <span style="color:var(--on-navy-mute);margin:0 14px 0 8px">Regionen</span><a href="/regionen/hamburg/">Hamburg</a><a href="/regionen/bremen/">Bremen</a><a href="/regionen/hannover/">Hannover</a><a href="/regionen/osnabrueck/">Osnabrück</a><a href="/regionen/oldenburg/">Oldenburg</a><a href="/regionen/kiel/">Kiel</a><a href="/regionen/braunschweig/">Braunschweig</a>
   </div>
 </footer>
 

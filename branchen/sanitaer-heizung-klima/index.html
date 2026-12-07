@@ -128,6 +128,21 @@
     header.nav{top:64px}
   }
 </style>
+<style id="v6-kopf">
+  /* Einheitlicher Auftritt nach Version 6 (27.11.2026): Kopfzeile, Überschriften, Labels */
+  body header.nav .wrap{max-width:1440px}
+  body header.nav .mark-rahmen{padding:6px}
+  body header.nav .mark-rahmen .mark{width:44px;height:44px}
+  body header.nav .wordmark{font-size:1.3rem}
+  body header.nav .wordmark small{font-size:.78rem;white-space:nowrap}
+  body .nav-links{gap:26px}
+  body .nav-links a{font-size:1.02rem}
+  body .nav-links .btn{padding:14px 22px}
+  @media (min-width:1120px) and (max-width:1279px){body .nav-links{gap:16px}body .nav-links a{font-size:.95rem}}
+  main h1,main h2{font-weight:700}
+  main .eyebrow{letter-spacing:0;text-transform:none;font-size:var(--fs-2)}
+  @media (max-width:760px){main table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}}
+</style>
 </head>
 <body>
 <style>
@@ -266,13 +281,13 @@
      aus dem Farbwechsel heraus, sie steht immer auf Navy. */
   .mark{
     width:34px;height:34px;flex:none;
-    background:url("img/signet-navy.svg") center/contain no-repeat;
+    background:url("/img/signet-navy.svg") center/contain no-repeat;
   }
-  :root[data-theme="dark"] .mark:not(.invert),:root:not([data-theme="light"]) .mark:not(.invert){background-image:url("img/signet-petrol.svg")}
-  @media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .mark:not(.invert){background-image:url("img/signet-navy.svg")}}
+  :root[data-theme="dark"] .mark:not(.invert),:root:not([data-theme="light"]) .mark:not(.invert){background-image:url("/img/signet-petrol.svg")}
+  @media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .mark:not(.invert){background-image:url("/img/signet-navy.svg")}}
   /* Fusszeile: weisse Fassung ohne Flaeche, deshalb etwas groesser.
      Bleibt unter 48 px und damit die kleine Fassung. */
-  .mark.invert{width:40px;height:40px;background-image:url("img/signet-weiss.svg")}
+  .mark.invert{width:40px;height:40px;background-image:url("/img/signet-weiss.svg")}
   .wordmark{
     font-family:"Source Serif 4","Source Serif Fallback",Georgia,serif;font-weight:600;font-size:var(--fs-3);line-height:1.1;
     letter-spacing:.075em;text-transform:uppercase;
@@ -818,7 +833,7 @@
 <g font-family="Libre Franklin, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.5" fill="#5FD3C4"><text x="14" y="24">HERSTELLER · GROSSHANDEL · HANDWERK</text><text x="14" y="46">VORLAUF 35 °C</text></g>
 </svg></div><figure class="portrait"><img src="/img/stefan-bruendl-800.jpg" width="118" height="148" alt="Stefan Bründl"><figcaption><b>Stefan Bründl</b>20 Jahre Vertrieb · sitzt in Hamburg</figcaption></figure></div>
     </div>
-    <ul class="hero-fakten"><li><b>219</b>offene Vertriebsstellen mit Bezug zu SHK<small>bundesweit, ohne Zeitarbeit und Vermittler</small></li><li><b>76 %</b>davon seit mehr als vier Wochen online<small>Hersteller warten lange auf Außendienst</small></li><li><b>299.000</b>Wärmepumpen 2025 in Deutschland verkauft<small>plus 55 % laut Heizungsindustrie BDH</small></li></ul>
+    <ul class="hero-fakten"><li><b>221</b>offene Vertriebsstellen mit Bezug zu SHK<small>bundesweit, ohne Zeitarbeit und Vermittler</small></li><li><b>81 %</b>davon seit mehr als vier Wochen online<small>Hersteller warten lange auf Außendienst</small></li><li><b>299.000</b>Wärmepumpen 2025 in Deutschland verkauft<small>plus 55 % laut Heizungsindustrie BDH</small></li></ul>
   </div>
 </section>
 
@@ -867,7 +882,7 @@
         <p class="folge"><b>Für die Besetzung:</b> Klären Sie vorher, wie Durchverkauf gemessen wird. Sonst streitet der Neue im ersten Jahr über Zahlen statt zu verkaufen.</p>
       </div>
     </div>
-    <p class="quelle">Marktzahlen: <a href="https://www.arbeitsagentur.de/jobsuche/suche?angebotsart=1&amp;was=Vertrieb%20SHK" rel="noopener">Jobbörse der Bundesagentur für Arbeit</a>, Suchbegriff „Vertrieb SHK“, Stand 23. November 2026 · Heizungsabsatz: <a href="https://www.bdh-industrie.de/fileadmin/user_upload/Downloads/PresseMeldungen/PM_BDH_Jahresbilanz_Heizungsabsatz_faellt_auf_niedrigsten_Stand_seit_15_Jahren_01022026d.pdf" rel="noopener">BDH, Februar 2026</a> · Betriebe: <a href="https://www.zvshk.de/fileadmin/zvshk.de/user_upload/Redaktion/Bilder_Presse/12_PM_SHK_Bilanz_2025.pdf" rel="noopener">ZVSHK, Mai 2026</a> · Gesetz: <a href="https://www.bundesregierung.de/breg-de/schwerpunkte/wirksam-regieren/neues-gebaeudemodernisierungsgesetz-2430284" rel="noopener">Bundesregierung, Juli 2026</a> · Messe: <a href="https://ish.messefrankfurt.com/" rel="noopener">ISH</a> · Übrige Angaben: Einordnung aus der Besetzungspraxis</p>
+    <p class="quelle">Marktzahlen: <a href="https://www.arbeitsagentur.de/jobsuche/suche?angebotsart=1&amp;was=Vertrieb%20SHK" rel="noopener">Jobbörse der Bundesagentur für Arbeit</a>, Suchbegriff „Vertrieb SHK“, Stand 7. Dezember 2026 · Heizungsabsatz: <a href="https://www.bdh-industrie.de/fileadmin/user_upload/Downloads/PresseMeldungen/PM_BDH_Jahresbilanz_Heizungsabsatz_faellt_auf_niedrigsten_Stand_seit_15_Jahren_01022026d.pdf" rel="noopener">BDH, Februar 2026</a> · Betriebe: <a href="https://www.zvshk.de/fileadmin/zvshk.de/user_upload/Redaktion/Bilder_Presse/12_PM_SHK_Bilanz_2025.pdf" rel="noopener">ZVSHK, Mai 2026</a> · Gesetz: <a href="https://www.bundesregierung.de/breg-de/schwerpunkte/wirksam-regieren/neues-gebaeudemodernisierungsgesetz-2430284" rel="noopener">Bundesregierung, Juli 2026</a> · Messe: <a href="https://ish.messefrankfurt.com/" rel="noopener">ISH</a> · Übrige Angaben: Einordnung aus der Besetzungspraxis</p>
   </div>
 </section>
 
@@ -902,7 +917,7 @@
 <section class="raum-eng">
   <div class="wrap">
     <p class="eyebrow">Weitere Branchen und Regionen</p>
-    <ul class="linkliste"><li><a href="/branchen/baustoffe/">Baustoffe</a></li><li><a href="/branchen/elektrotechnik/">Elektrotechnik und Automatisierung</a></li><li><a href="/branchen/maschinenbau/">Maschinenbau</a></li><li><a href="/branchen/logistik/">Logistik und Spedition</a></li><li><a href="/regionen/hamburg/">Hamburg und der Norden</a></li><li><a href="/regionen/bremen/">Bremen</a></li><li><a href="/regionen/hannover/">Hannover</a></li><li><a href="/regionen/osnabrueck/">Osnabrück</a></li><li><a href="/regionen/oldenburg/">Oldenburg</a></li></ul>
+    <ul class="linkliste"><li><a href="/branchen/baustoffe/">Baustoffe</a></li><li><a href="/branchen/elektrotechnik/">Elektrotechnik und Automatisierung</a></li><li><a href="/branchen/maschinenbau/">Maschinenbau</a></li><li><a href="/branchen/logistik/">Logistik und Spedition</a></li><li><a href="/regionen/hamburg/">Hamburg und der Norden</a></li><li><a href="/regionen/bremen/">Bremen</a></li><li><a href="/regionen/hannover/">Hannover</a></li><li><a href="/regionen/osnabrueck/">Osnabrück</a></li><li><a href="/regionen/oldenburg/">Oldenburg</a></li><li><a href="/branchen/medizintechnik/">Medizintechnik</a></li><li><a href="/branchen/software-mittelstand/">Software für den Mittelstand</a></li><li><a href="/regionen/kiel/">Kiel</a></li><li><a href="/regionen/braunschweig/">Braunschweig</a></li></ul>
     <p class="eyebrow" style="margin-top:26px">Werkzeuge und Wissen</p>
     <ul class="linkliste"><li><a href="/besetzung/">So läuft eine Besetzung</a></li><li><a href="/vakanzdiagnose/">Vakanzdiagnose</a></li><li><a href="/besetzungscheck/">Besetzungscheck</a></li><li><a href="/gebietsverkaufsleiter/">Gebietsverkaufsleiter besetzen</a></li><li><a href="/wissen/was-kostet-ein-personalberater-fuer-den-vertrieb/">Was kostet ein Personalberater für den Vertrieb?</a></li><li><a href="/einarbeitung/">Einarbeitung: die ersten 90 Tage</a></li><li><a href="/wissen/fehlbesetzung-vertrieb/">Fehlbesetzung im Vertrieb vermeiden</a></li></ul>
   </div>
@@ -948,8 +963,8 @@
   </div>
   <div class="wrap" style="padding-top:22px;margin-top:22px;border-top:1px solid rgba(231,237,243,.14);font-size:var(--fs-1);line-height:2">
     <span style="color:var(--on-navy-mute);margin-right:14px">Rollen</span><a href="/vertriebsleiter/">Vertriebsleiter</a><a href="/key-account-manager/">Key Account Manager</a><a href="/gebietsverkaufsleiter/">Gebietsverkaufsleiter</a>
-    <span style="color:var(--on-navy-mute);margin:0 14px 0 8px">Branchen</span><a href="/branchen/maschinenbau/">Maschinenbau</a><a href="/branchen/logistik/">Logistik</a><a href="/branchen/elektrotechnik/">Elektrotechnik</a><a href="/branchen/sanitaer-heizung-klima/">SHK</a><a href="/branchen/baustoffe/">Baustoffe</a>
-    <span style="color:var(--on-navy-mute);margin:0 14px 0 8px">Regionen</span><a href="/regionen/hamburg/">Hamburg</a><a href="/regionen/bremen/">Bremen</a><a href="/regionen/hannover/">Hannover</a><a href="/regionen/osnabrueck/">Osnabrück</a><a href="/regionen/oldenburg/">Oldenburg</a>
+    <span style="color:var(--on-navy-mute);margin:0 14px 0 8px">Branchen</span><a href="/branchen/maschinenbau/">Maschinenbau</a><a href="/branchen/logistik/">Logistik</a><a href="/branchen/elektrotechnik/">Elektrotechnik</a><a href="/branchen/sanitaer-heizung-klima/">SHK</a><a href="/branchen/baustoffe/">Baustoffe</a><a href="/branchen/medizintechnik/">Medizintechnik</a><a href="/branchen/software-mittelstand/">Software</a>
+    <span style="color:var(--on-navy-mute);margin:0 14px 0 8px">Regionen</span><a href="/regionen/hamburg/">Hamburg</a><a href="/regionen/bremen/">Bremen</a><a href="/regionen/hannover/">Hannover</a><a href="/regionen/osnabrueck/">Osnabrück</a><a href="/regionen/oldenburg/">Oldenburg</a><a href="/regionen/kiel/">Kiel</a><a href="/regionen/braunschweig/">Braunschweig</a>
   </div>
 </footer>
 

@@ -152,15 +152,15 @@
 </style>
 <style id="v6">
   /* Startseite Version 6 (24.11.2026) */
-  header.nav .wrap{max-width:1440px}
-  header.nav .mark-rahmen{padding:6px}
-  header.nav .mark-rahmen .mark{width:44px;height:44px}
-  header.nav .wordmark{font-size:1.3rem}
-  header.nav .wordmark small{font-size:.78rem}
-  .nav-links{gap:26px}
-  .nav-links a{font-size:1.02rem}
-  .nav-links .btn{padding:14px 22px}
-  @media (min-width:1120px) and (max-width:1279px){.nav-links{gap:16px}.nav-links a{font-size:.95rem}}
+  body header.nav .wrap{max-width:1440px}
+  body header.nav .mark-rahmen{padding:6px}
+  body header.nav .mark-rahmen .mark{width:44px;height:44px}
+  body header.nav .wordmark{font-size:1.3rem}
+  body header.nav .wordmark small{font-size:.78rem;white-space:nowrap}
+  body .nav-links{gap:26px}
+  body .nav-links a{font-size:1.02rem}
+  body .nav-links .btn{padding:14px 22px}
+  @media (min-width:1120px) and (max-width:1279px){body .nav-links{gap:16px}body .nav-links a{font-size:.95rem}}
 
   .v6 section{border-bottom:0}
   .v6-wrap{max-width:1180px;margin:0 auto;padding:0 28px}
@@ -1218,7 +1218,7 @@
       </details>
       <details>
         <summary>Kennen Sie unsere Branche?</summary>
-        <p>Ich kenne den Vertrieb, und der bricht in fast jeder Branche an denselben Stellen: Gebietszuschnitt, Provisionsmodell, Einarbeitung, Führung. Was an Ihrem Markt besonders ist, also Kunden, Zyklen und wer um dieselben Leute wirbt, erarbeite ich in der Diagnose, bevor die erste Ansprache rausgeht. Wie ich einzelne Märkte lese, zeigen die Seiten zu <a href="/branchen/maschinenbau/">Maschinenbau</a>, <a href="/branchen/logistik/">Logistik</a>, <a href="/branchen/elektrotechnik/">Elektrotechnik</a>, <a href="/branchen/sanitaer-heizung-klima/">Sanitär, Heizung, Klima</a> und <a href="/branchen/baustoffe/">Baustoffe</a> sowie zu <a href="/regionen/hamburg/">Hamburg</a>, <a href="/regionen/bremen/">Bremen</a>, <a href="/regionen/hannover/">Hannover</a>, <a href="/regionen/osnabrueck/">Osnabrück</a> und <a href="/regionen/oldenburg/">Oldenburg</a>.</p>
+        <p>Ich kenne den Vertrieb, und der bricht in fast jeder Branche an denselben Stellen: Gebietszuschnitt, Provisionsmodell, Einarbeitung, Führung. Was an Ihrem Markt besonders ist, also Kunden, Zyklen und wer um dieselben Leute wirbt, erarbeite ich in der Diagnose, bevor die erste Ansprache rausgeht. Wie ich einzelne Märkte lese, zeigen die Seiten zu <a href="/branchen/maschinenbau/">Maschinenbau</a>, <a href="/branchen/logistik/">Logistik</a>, <a href="/branchen/elektrotechnik/">Elektrotechnik</a>, <a href="/branchen/sanitaer-heizung-klima/">Sanitär, Heizung, Klima</a>, <a href="/branchen/baustoffe/">Baustoffe</a>, <a href="/branchen/medizintechnik/">Medizintechnik</a> und <a href="/branchen/software-mittelstand/">Software für den Mittelstand</a> sowie zu <a href="/regionen/hamburg/">Hamburg</a>, <a href="/regionen/bremen/">Bremen</a>, <a href="/regionen/hannover/">Hannover</a>, <a href="/regionen/osnabrueck/">Osnabrück</a>, <a href="/regionen/oldenburg/">Oldenburg</a>, <a href="/regionen/kiel/">Kiel</a> und <a href="/regionen/braunschweig/">Braunschweig</a>.</p>
       </details>
       <details>
         <summary>Wie schnell sehe ich die ersten Kandidaten?</summary>
@@ -1236,22 +1236,26 @@
     <div class="v6-listen rev">
       <div>
         <h3>Branchen</h3>
-        <a href="/branchen/maschinenbau/"><b>Maschinenbau</b><span>1.914 offen · 77&nbsp;% über 4 Wochen</span></a>
-        <a href="/branchen/elektrotechnik/"><b>Elektrotechnik und Automatisierung</b><span>914 offen · 73&nbsp;%</span></a>
-        <a href="/branchen/baustoffe/"><b>Baustoffe</b><span>347 offen · 79&nbsp;%</span></a>
-        <a href="/branchen/logistik/"><b>Logistik und Spedition</b><span>326 offen · 74&nbsp;%</span></a>
-        <a href="/branchen/sanitaer-heizung-klima/"><b>Sanitär, Heizung, Klima</b><span>219 offen · 76&nbsp;%</span></a>
+        <a href="/branchen/maschinenbau/"><b>Maschinenbau</b><span>1.876 offen · 78&nbsp;% über 4 Wochen</span></a>
+        <a href="/branchen/elektrotechnik/"><b>Elektrotechnik und Automatisierung</b><span>911 offen · 72&nbsp;%</span></a>
+        <a href="/branchen/baustoffe/"><b>Baustoffe</b><span>351 offen · 72&nbsp;%</span></a>
+        <a href="/branchen/logistik/"><b>Logistik und Spedition</b><span>342 offen · 73&nbsp;%</span></a>
+        <a href="/branchen/software-mittelstand/"><b>Software für den Mittelstand</b><span>324 offen · 78&nbsp;%</span></a>
+        <a href="/branchen/medizintechnik/"><b>Medizintechnik</b><span>254 offen · 75&nbsp;%</span></a>
+        <a href="/branchen/sanitaer-heizung-klima/"><b>Sanitär, Heizung, Klima</b><span>221 offen · 81&nbsp;%</span></a>
       </div>
       <div>
         <h3>Regionen</h3>
-        <a href="/regionen/hamburg/"><b>Hamburg und der Norden</b><span>1.135 offen im Umkreis 50 km</span></a>
-        <a href="/regionen/osnabrueck/"><b>Osnabrück</b><span>909 offen</span></a>
-        <a href="/regionen/hannover/"><b>Hannover</b><span>742 offen</span></a>
-        <a href="/regionen/bremen/"><b>Bremen</b><span>617 offen</span></a>
-        <a href="/regionen/oldenburg/"><b>Oldenburg</b><span>597 offen</span></a>
+        <a href="/regionen/hamburg/"><b>Hamburg und der Norden</b><span>1.094 offen im Umkreis 50 km</span></a>
+        <a href="/regionen/osnabrueck/"><b>Osnabrück</b><span>905 offen</span></a>
+        <a href="/regionen/hannover/"><b>Hannover</b><span>716 offen</span></a>
+        <a href="/regionen/bremen/"><b>Bremen</b><span>604 offen</span></a>
+        <a href="/regionen/oldenburg/"><b>Oldenburg</b><span>578 offen</span></a>
+        <a href="/regionen/braunschweig/"><b>Braunschweig</b><span>455 offen</span></a>
+        <a href="/regionen/kiel/"><b>Kiel</b><span>280 offen</span></a>
       </div>
     </div>
-    <p class="v6-quelle">Offene Vertriebsstellen in der Jobbörse der Bundesagentur für Arbeit, Stand 23. November 2026, ohne Zeitarbeit und private Vermittler.</p>
+    <p class="v6-quelle">Offene Vertriebsstellen in der Jobbörse der Bundesagentur für Arbeit, Stand 7. Dezember 2026, ohne Zeitarbeit und private Vermittler.</p>
     <div class="wkh-raster rev" style="margin-top:44px">
       <a class="wkh-karte" href="/wissen/was-kostet-eine-unbesetzte-vertriebsstelle/"><span class="wkh-art">Wissen · 6 Minuten</span><h3>Was kostet eine unbesetzte Vertriebsstelle?</h3><p>Mehr, als das eingesparte Gehalt vermuten lässt. Die Rechnung mit vier eigenen Zahlen und was in keiner Rechnung auftaucht.</p><span class="wkh-link">Zum Beitrag →</span></a>
       <a class="wkh-karte" href="/downloads/#rechner"><span class="wkh-art">Werkzeug · 2 Minuten</span><h3>Vakanzrechner</h3><p>Vier Zahlen, ein Ergebnis: was Ihre offene Stelle im Monat kostet. Dazu das Arbeitsblatt als PDF zum Ausdrucken.</p><span class="wkh-link">Jetzt rechnen →</span></a>
@@ -1323,8 +1327,8 @@
   </div>
   <div class="wrap" style="padding-top:22px;margin-top:22px;border-top:1px solid rgba(231,237,243,.14);font-size:var(--fs-1);line-height:2">
     <span style="color:var(--on-navy-mute);margin-right:14px">Rollen</span><a href="/vertriebsleiter/">Vertriebsleiter</a><a href="/key-account-manager/">Key Account Manager</a><a href="/gebietsverkaufsleiter/">Gebietsverkaufsleiter</a>
-    <span style="color:var(--on-navy-mute);margin:0 14px 0 8px">Branchen</span><a href="/branchen/maschinenbau/">Maschinenbau</a><a href="/branchen/logistik/">Logistik</a><a href="/branchen/elektrotechnik/">Elektrotechnik</a><a href="/branchen/sanitaer-heizung-klima/">SHK</a><a href="/branchen/baustoffe/">Baustoffe</a>
-    <span style="color:var(--on-navy-mute);margin:0 14px 0 8px">Regionen</span><a href="/regionen/hamburg/">Hamburg</a><a href="/regionen/bremen/">Bremen</a><a href="/regionen/hannover/">Hannover</a><a href="/regionen/osnabrueck/">Osnabrück</a><a href="/regionen/oldenburg/">Oldenburg</a>
+    <span style="color:var(--on-navy-mute);margin:0 14px 0 8px">Branchen</span><a href="/branchen/maschinenbau/">Maschinenbau</a><a href="/branchen/logistik/">Logistik</a><a href="/branchen/elektrotechnik/">Elektrotechnik</a><a href="/branchen/sanitaer-heizung-klima/">SHK</a><a href="/branchen/baustoffe/">Baustoffe</a><a href="/branchen/medizintechnik/">Medizintechnik</a><a href="/branchen/software-mittelstand/">Software</a>
+    <span style="color:var(--on-navy-mute);margin:0 14px 0 8px">Regionen</span><a href="/regionen/hamburg/">Hamburg</a><a href="/regionen/bremen/">Bremen</a><a href="/regionen/hannover/">Hannover</a><a href="/regionen/osnabrueck/">Osnabrück</a><a href="/regionen/oldenburg/">Oldenburg</a><a href="/regionen/kiel/">Kiel</a><a href="/regionen/braunschweig/">Braunschweig</a>
   </div>
 </footer>
 
@@ -1575,7 +1579,7 @@
      "name": "Kennen Sie unsere Branche?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Ich kenne den Vertrieb, und der bricht in fast jeder Branche an denselben Stellen: Gebietszuschnitt, Provisionsmodell, Einarbeitung, Führung. Was an Ihrem Markt besonders ist, also Kunden, Zyklen und wer um dieselben Leute wirbt, erarbeite ich in der Diagnose, bevor die erste Ansprache rausgeht. Wie ich einzelne Märkte lese, zeigen die Seiten zu Maschinenbau, Logistik, Elektrotechnik, Sanitär, Heizung, Klima und Baustoffe sowie zu Hamburg, Bremen, Hannover, Osnabrück und Oldenburg."
+      "text": "Ich kenne den Vertrieb, und der bricht in fast jeder Branche an denselben Stellen: Gebietszuschnitt, Provisionsmodell, Einarbeitung, Führung. Was an Ihrem Markt besonders ist, also Kunden, Zyklen und wer um dieselben Leute wirbt, erarbeite ich in der Diagnose, bevor die erste Ansprache rausgeht. Wie ich einzelne Märkte lese, zeigen die Seiten zu Maschinenbau, Logistik, Elektrotechnik, Sanitär, Heizung, Klima, Baustoffe, Medizintechnik und Software für den Mittelstand sowie zu Hamburg, Bremen, Hannover, Osnabrück, Oldenburg, Kiel und Braunschweig."
      }
     },
     {

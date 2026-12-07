@@ -128,6 +128,21 @@
     header.nav{top:64px}
   }
 </style>
+<style id="v6-kopf">
+  /* Einheitlicher Auftritt nach Version 6 (27.11.2026): Kopfzeile, Überschriften, Labels */
+  body header.nav .wrap{max-width:1440px}
+  body header.nav .mark-rahmen{padding:6px}
+  body header.nav .mark-rahmen .mark{width:44px;height:44px}
+  body header.nav .wordmark{font-size:1.3rem}
+  body header.nav .wordmark small{font-size:.78rem;white-space:nowrap}
+  body .nav-links{gap:26px}
+  body .nav-links a{font-size:1.02rem}
+  body .nav-links .btn{padding:14px 22px}
+  @media (min-width:1120px) and (max-width:1279px){body .nav-links{gap:16px}body .nav-links a{font-size:.95rem}}
+  main h1,main h2{font-weight:700}
+  main .eyebrow{letter-spacing:0;text-transform:none;font-size:var(--fs-2)}
+  @media (max-width:760px){main table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}}
+</style>
 </head>
 <body>
 <style>
@@ -266,13 +281,13 @@
      aus dem Farbwechsel heraus, sie steht immer auf Navy. */
   .mark{
     width:34px;height:34px;flex:none;
-    background:url("img/signet-navy.svg") center/contain no-repeat;
+    background:url("/img/signet-navy.svg") center/contain no-repeat;
   }
-  :root[data-theme="dark"] .mark:not(.invert),:root:not([data-theme="light"]) .mark:not(.invert){background-image:url("img/signet-petrol.svg")}
-  @media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .mark:not(.invert){background-image:url("img/signet-navy.svg")}}
+  :root[data-theme="dark"] .mark:not(.invert),:root:not([data-theme="light"]) .mark:not(.invert){background-image:url("/img/signet-petrol.svg")}
+  @media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .mark:not(.invert){background-image:url("/img/signet-navy.svg")}}
   /* Fusszeile: weisse Fassung ohne Flaeche, deshalb etwas groesser.
      Bleibt unter 48 px und damit die kleine Fassung. */
-  .mark.invert{width:40px;height:40px;background-image:url("img/signet-weiss.svg")}
+  .mark.invert{width:40px;height:40px;background-image:url("/img/signet-weiss.svg")}
   .wordmark{
     font-family:"Source Serif 4","Source Serif Fallback",Georgia,serif;font-weight:600;font-size:var(--fs-3);line-height:1.1;
     letter-spacing:.075em;text-transform:uppercase;
@@ -855,8 +870,8 @@
     <p class="eyebrow">Der Markt in Zahlen</p>
     <h2>Was der Maschinenbau gerade im Vertrieb sucht</h2>
     <p class="lead">Ausgewertet aus der Jobbörse der Bundesagentur für Arbeit, Branche Metall, Maschinenbau, Anlagenbau.</p>
-    <ul class="kennz"><li><b>1.914</b><span>offene Vertriebsstellen im Maschinenbau bundesweit</span></li><li><b>77 %</b><span>davon seit mehr als vier Wochen online</span></li><li><b>63</b><span>davon im Umkreis von 50 km um Hamburg</span></li><li><b>Hamburg</b><span>ist der Ort mit den meisten Anzeigen, vor Berlin und Chemnitz</span></li></ul>
-    <p class="quelle">Quelle: Jobbörse der Bundesagentur für Arbeit, Suchbegriff „Vertrieb“, nur Arbeitsstellen, ohne Zeitarbeit und private Vermittler, Stand 23. November 2026.</p>
+    <ul class="kennz"><li><b>1.876</b><span>offene Vertriebsstellen im Maschinenbau bundesweit</span></li><li><b>78 %</b><span>davon seit mehr als vier Wochen online</span></li><li><b>63</b><span>davon im Umkreis von 50 km um Hamburg</span></li><li><b>Hamburg</b><span>ist der Ort mit den meisten Anzeigen, vor Berlin und Chemnitz</span></li></ul>
+    <p class="quelle">Quelle: Jobbörse der Bundesagentur für Arbeit, Suchbegriff „Vertrieb“, nur Arbeitsstellen, ohne Zeitarbeit und private Vermittler, Stand 7. Dezember 2026.</p>
   </div>
 </section>
 
@@ -974,7 +989,7 @@
 <section class="raum-eng">
   <div class="wrap">
     <p class="eyebrow">Weitere Branchen und Regionen</p>
-    <ul class="linkliste"><li><a href="/branchen/logistik/">Logistik und Spedition</a></li><li><a href="/branchen/elektrotechnik/">Elektrotechnik und Automatisierung</a></li><li><a href="/regionen/hamburg/">Hamburg und der Norden</a></li><li><a href="/regionen/bremen/">Bremen</a></li><li><a href="/regionen/hannover/">Hannover</a></li><li><a href="/branchen/sanitaer-heizung-klima/">Sanitär, Heizung, Klima</a></li><li><a href="/branchen/baustoffe/">Baustoffe</a></li><li><a href="/regionen/osnabrueck/">Osnabrück</a></li><li><a href="/regionen/oldenburg/">Oldenburg</a></li></ul>
+    <ul class="linkliste"><li><a href="/branchen/logistik/">Logistik und Spedition</a></li><li><a href="/branchen/elektrotechnik/">Elektrotechnik und Automatisierung</a></li><li><a href="/regionen/hamburg/">Hamburg und der Norden</a></li><li><a href="/regionen/bremen/">Bremen</a></li><li><a href="/regionen/hannover/">Hannover</a></li><li><a href="/branchen/sanitaer-heizung-klima/">Sanitär, Heizung, Klima</a></li><li><a href="/branchen/baustoffe/">Baustoffe</a></li><li><a href="/regionen/osnabrueck/">Osnabrück</a></li><li><a href="/regionen/oldenburg/">Oldenburg</a></li><li><a href="/branchen/medizintechnik/">Medizintechnik</a></li><li><a href="/branchen/software-mittelstand/">Software für den Mittelstand</a></li><li><a href="/regionen/kiel/">Kiel</a></li><li><a href="/regionen/braunschweig/">Braunschweig</a></li></ul>
     <p class="eyebrow" style="margin-top:26px">Werkzeuge und Wissen</p>
     <ul class="linkliste"><li><a href="/besetzung/">So läuft eine Besetzung</a></li><li><a href="/vakanzdiagnose/">Vakanzdiagnose</a></li><li><a href="/besetzungscheck/">Besetzungscheck</a></li><li><a href="/wissen/was-kostet-eine-unbesetzte-vertriebsstelle/">Was kostet eine unbesetzte Vertriebsstelle?</a></li><li><a href="/wissen/was-kostet-ein-personalberater-fuer-den-vertrieb/">Was kostet ein Personalberater für den Vertrieb?</a></li><li><a href="/wissen/key-account-manager-finden/">Key Account Manager finden</a></li><li><a href="/wissen/vertriebsleiter-finden/">Vertriebsleiter finden</a></li><li><a href="/einarbeitung/">Einarbeitung: die ersten 90 Tage</a></li><li><a href="/wissen/fehlbesetzung-vertrieb/">Fehlbesetzung im Vertrieb vermeiden</a></li></ul>
   </div>
@@ -1021,8 +1036,8 @@
   </div>
   <div class="wrap" style="padding-top:22px;margin-top:22px;border-top:1px solid rgba(231,237,243,.14);font-size:var(--fs-1);line-height:2">
     <span style="color:var(--on-navy-mute);margin-right:14px">Rollen</span><a href="/vertriebsleiter/">Vertriebsleiter</a><a href="/key-account-manager/">Key Account Manager</a><a href="/gebietsverkaufsleiter/">Gebietsverkaufsleiter</a>
-    <span style="color:var(--on-navy-mute);margin:0 14px 0 8px">Branchen</span><a href="/branchen/maschinenbau/">Maschinenbau</a><a href="/branchen/logistik/">Logistik</a><a href="/branchen/elektrotechnik/">Elektrotechnik</a><a href="/branchen/sanitaer-heizung-klima/">SHK</a><a href="/branchen/baustoffe/">Baustoffe</a>
-    <span style="color:var(--on-navy-mute);margin:0 14px 0 8px">Regionen</span><a href="/regionen/hamburg/">Hamburg</a><a href="/regionen/bremen/">Bremen</a><a href="/regionen/hannover/">Hannover</a><a href="/regionen/osnabrueck/">Osnabrück</a><a href="/regionen/oldenburg/">Oldenburg</a>
+    <span style="color:var(--on-navy-mute);margin:0 14px 0 8px">Branchen</span><a href="/branchen/maschinenbau/">Maschinenbau</a><a href="/branchen/logistik/">Logistik</a><a href="/branchen/elektrotechnik/">Elektrotechnik</a><a href="/branchen/sanitaer-heizung-klima/">SHK</a><a href="/branchen/baustoffe/">Baustoffe</a><a href="/branchen/medizintechnik/">Medizintechnik</a><a href="/branchen/software-mittelstand/">Software</a>
+    <span style="color:var(--on-navy-mute);margin:0 14px 0 8px">Regionen</span><a href="/regionen/hamburg/">Hamburg</a><a href="/regionen/bremen/">Bremen</a><a href="/regionen/hannover/">Hannover</a><a href="/regionen/osnabrueck/">Osnabrück</a><a href="/regionen/oldenburg/">Oldenburg</a><a href="/regionen/kiel/">Kiel</a><a href="/regionen/braunschweig/">Braunschweig</a>
   </div>
 </footer>
 

@@ -143,6 +143,21 @@
   }
  ]
 }</script>
+<style id="v6-kopf">
+  /* Einheitlicher Auftritt nach Version 6 (27.11.2026): Kopfzeile, Überschriften, Labels */
+  body header.nav .wrap{max-width:1440px}
+  body header.nav .mark-rahmen{padding:6px}
+  body header.nav .mark-rahmen .mark{width:44px;height:44px}
+  body header.nav .wordmark{font-size:1.3rem}
+  body header.nav .wordmark small{font-size:.78rem;white-space:nowrap}
+  body .nav-links{gap:26px}
+  body .nav-links a{font-size:1.02rem}
+  body .nav-links .btn{padding:14px 22px}
+  @media (min-width:1120px) and (max-width:1279px){body .nav-links{gap:16px}body .nav-links a{font-size:.95rem}}
+  main h1,main h2{font-weight:700}
+  main .eyebrow{letter-spacing:0;text-transform:none;font-size:var(--fs-2)}
+  @media (max-width:760px){main table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}}
+</style>
 </head>
 <body>
 <style>
@@ -829,7 +844,7 @@
       <a class="btn" href="/erstgespraech/">Erstgespräch vereinbaren</a>
       <a class="btn btn-ghost" href="tel:+494064532446">Anrufen: 040 64532446</a>
     </div>
-    <dl class="fakten rev"><div><dt>Honorar</dt><dd>30 %<small>des Zieljahresgehalts, in drei Raten</small></dd></div><div><dt>Shortlist</dt><dd>Woche 4–6<small>drei Kandidaten, alle selbst gesprochen</small></dd></div><div><dt>Prüfung</dt><dd>Belege<small>statt Titel und Branchenschlagworten</small></dd></div></dl>
+    <dl class="fakten rev"><div><dt>Honorar</dt><dd>30 %<small>des Zieljahresgehalts, in drei Raten</small></dd></div><div><dt>Shortlist</dt><dd>Woche 4–6<small>ausgewählte Kandidaten, alle selbst gesprochen</small></dd></div><div><dt>Prüfung</dt><dd>Belege<small>statt Titel und Branchenschlagworten</small></dd></div></dl>
   </div>
 </section>
 <section>
@@ -868,7 +883,7 @@
       <li><span class="zs-wo">Woche 1</span><h3>Briefing</h3><p>Mit Ihnen und der Person, an die der Key Account Manager berichtet.</p><p class="zs-liefer"><b>Bei dieser Rolle</b>Wir schauen auf die fünf bis zehn wichtigsten Kunden: wer dort entscheidet, wie viel Umsatz daran hängt und wer sie heute betreut.</p></li>
       <li><span class="zs-wo">Woche 1–2</span><h3>Vakanzdiagnose</h3><p>Passt der Zuschnitt zur Gehaltsspanne und zum Markt?</p><p class="zs-liefer"><b>Bei dieser Rolle</b>Ich vergleiche Ihre Vorstellung mit dem, was Firmen mit ähnlicher Kundenstruktur anbieten. Passt es nicht, erfahren Sie es vor der Suche.</p></li>
       <li><span class="zs-wo">Woche 2–5</span><h3>Direktansprache</h3><p>Überwiegend am Telefon, bei Lieferanten, Wettbewerbern und Firmen mit ähnlichen Kunden.</p><p class="zs-liefer"><b>Bei dieser Rolle</b>Ich frage nach Kunden, Umsatzgrößen und Jahresgesprächen, nicht nach Lieblingsbranchen.</p></li>
-      <li><span class="zs-wo">Woche 4–6</span><h3>Shortlist</h3><p>Drei Profile mit Einschätzung und benanntem Risiko.</p><p class="zs-liefer"><b>Bei dieser Rolle</b>Zu jedem Profil: welche Kunden betreut wurden, wie sich der Umsatz dort entwickelt hat und was der Kandidat in der letzten Verhandlung erreicht hat.</p></li>
+      <li><span class="zs-wo">Woche 4–6</span><h3>Shortlist</h3><p>Ausgewählte Profile mit Einschätzung und benanntem Risiko.</p><p class="zs-liefer"><b>Bei dieser Rolle</b>Zu jedem Profil: welche Kunden betreut wurden, wie sich der Umsatz dort entwickelt hat und was der Kandidat in der letzten Verhandlung erreicht hat.</p></li>
     </ol>
     <p class="cta-note" style="margin-top:30px">Den vollständigen Ablauf mit allen Lieferungen finden Sie auf der Seite <a href="/besetzung/">Vertriebsstelle besetzen</a>. Wie Sie die Rolle selbst klären und welche Fragen im Gespräch weiterhelfen, steht im Ratgeber <a href="/wissen/key-account-manager-finden/">Key Account Manager finden</a>.</p>
   </div>
@@ -953,8 +968,8 @@
   </div>
   <div class="wrap" style="padding-top:22px;margin-top:22px;border-top:1px solid rgba(231,237,243,.14);font-size:var(--fs-1);line-height:2">
     <span style="color:var(--on-navy-mute);margin-right:14px">Rollen</span><a href="/vertriebsleiter/">Vertriebsleiter</a><a href="/key-account-manager/">Key Account Manager</a><a href="/gebietsverkaufsleiter/">Gebietsverkaufsleiter</a>
-    <span style="color:var(--on-navy-mute);margin:0 14px 0 8px">Branchen</span><a href="/branchen/maschinenbau/">Maschinenbau</a><a href="/branchen/logistik/">Logistik</a><a href="/branchen/elektrotechnik/">Elektrotechnik</a><a href="/branchen/sanitaer-heizung-klima/">SHK</a><a href="/branchen/baustoffe/">Baustoffe</a>
-    <span style="color:var(--on-navy-mute);margin:0 14px 0 8px">Regionen</span><a href="/regionen/hamburg/">Hamburg</a><a href="/regionen/bremen/">Bremen</a><a href="/regionen/hannover/">Hannover</a><a href="/regionen/osnabrueck/">Osnabrück</a><a href="/regionen/oldenburg/">Oldenburg</a>
+    <span style="color:var(--on-navy-mute);margin:0 14px 0 8px">Branchen</span><a href="/branchen/maschinenbau/">Maschinenbau</a><a href="/branchen/logistik/">Logistik</a><a href="/branchen/elektrotechnik/">Elektrotechnik</a><a href="/branchen/sanitaer-heizung-klima/">SHK</a><a href="/branchen/baustoffe/">Baustoffe</a><a href="/branchen/medizintechnik/">Medizintechnik</a><a href="/branchen/software-mittelstand/">Software</a>
+    <span style="color:var(--on-navy-mute);margin:0 14px 0 8px">Regionen</span><a href="/regionen/hamburg/">Hamburg</a><a href="/regionen/bremen/">Bremen</a><a href="/regionen/hannover/">Hannover</a><a href="/regionen/osnabrueck/">Osnabrück</a><a href="/regionen/oldenburg/">Oldenburg</a><a href="/regionen/kiel/">Kiel</a><a href="/regionen/braunschweig/">Braunschweig</a>
   </div>
 </footer>
 

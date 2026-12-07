@@ -128,6 +128,21 @@
     header.nav{top:64px}
   }
 </style>
+<style id="v6-kopf">
+  /* Einheitlicher Auftritt nach Version 6 (27.11.2026): Kopfzeile, Überschriften, Labels */
+  body header.nav .wrap{max-width:1440px}
+  body header.nav .mark-rahmen{padding:6px}
+  body header.nav .mark-rahmen .mark{width:44px;height:44px}
+  body header.nav .wordmark{font-size:1.3rem}
+  body header.nav .wordmark small{font-size:.78rem;white-space:nowrap}
+  body .nav-links{gap:26px}
+  body .nav-links a{font-size:1.02rem}
+  body .nav-links .btn{padding:14px 22px}
+  @media (min-width:1120px) and (max-width:1279px){body .nav-links{gap:16px}body .nav-links a{font-size:.95rem}}
+  main h1,main h2{font-weight:700}
+  main .eyebrow{letter-spacing:0;text-transform:none;font-size:var(--fs-2)}
+  @media (max-width:760px){main table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}}
+</style>
 </head>
 <body>
 <style>
@@ -266,13 +281,13 @@
      aus dem Farbwechsel heraus, sie steht immer auf Navy. */
   .mark{
     width:34px;height:34px;flex:none;
-    background:url("img/signet-navy.svg") center/contain no-repeat;
+    background:url("/img/signet-navy.svg") center/contain no-repeat;
   }
-  :root[data-theme="dark"] .mark:not(.invert),:root:not([data-theme="light"]) .mark:not(.invert){background-image:url("img/signet-petrol.svg")}
-  @media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .mark:not(.invert){background-image:url("img/signet-navy.svg")}}
+  :root[data-theme="dark"] .mark:not(.invert),:root:not([data-theme="light"]) .mark:not(.invert){background-image:url("/img/signet-petrol.svg")}
+  @media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .mark:not(.invert){background-image:url("/img/signet-navy.svg")}}
   /* Fusszeile: weisse Fassung ohne Flaeche, deshalb etwas groesser.
      Bleibt unter 48 px und damit die kleine Fassung. */
-  .mark.invert{width:40px;height:40px;background-image:url("img/signet-weiss.svg")}
+  .mark.invert{width:40px;height:40px;background-image:url("/img/signet-weiss.svg")}
   .wordmark{
     font-family:"Source Serif 4","Source Serif Fallback",Georgia,serif;font-weight:600;font-size:var(--fs-3);line-height:1.1;
     letter-spacing:.075em;text-transform:uppercase;
@@ -818,7 +833,7 @@
 <g font-family="Libre Franklin, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.5" fill="#5FD3C4"><text x="540" y="30" text-anchor="end">53° 05′ N · 8° 48′ O</text></g>
 </svg></div><figure class="portrait"><img src="/img/stefan-bruendl-800.jpg" width="118" height="148" alt="Stefan Bründl"><figcaption><b>Stefan Bründl</b>20 Jahre Vertrieb · sitzt in Hamburg</figcaption></figure></div>
     </div>
-    <ul class="hero-fakten"><li><b>617</b>offene Vertriebsstellen im Umkreis von 50 km<small>ohne Zeitarbeit und Vermittler</small></li><li><b>72 %</b>davon seit mehr als vier Wochen online<small>in Bremen bleibt Vertrieb lange offen</small></li><li><b>Handel</b>sucht mit Abstand am meisten<small>vor Beratung und Maschinenbau</small></li></ul>
+    <ul class="hero-fakten"><li><b>604</b>offene Vertriebsstellen im Umkreis von 50 km<small>ohne Zeitarbeit und Vermittler</small></li><li><b>69 %</b>davon seit mehr als vier Wochen online<small>in Bremen bleibt Vertrieb lange offen</small></li><li><b>Handel</b>sucht mit Abstand am meisten<small>vor Beratung und Maschinenbau</small></li></ul>
   </div>
 </section>
 
@@ -857,7 +872,7 @@
       <div>
         <p class="nr">Der Markt in Zahlen</p>
         <h3>Handel vorn, Industrie dahinter</h3>
-        <p>In der Jobbörse der Bundesagentur sucht im Umkreis von 50 km der Handel mit Abstand am meisten Vertriebler (187 Anzeigen), dahinter Beratung (60) und Maschinenbau (44).</p>
+        <p>In der Jobbörse der Bundesagentur sucht im Umkreis von 50 km der Handel mit Abstand am meisten Vertriebler (179 Anzeigen), dahinter Beratung (65) und Maschinenbau (55).</p>
         <p class="folge"><b>Für die Besetzung:</b> Sie konkurrieren nicht nur mit Ihrer Branche, sondern mit dem Handel um dieselben Leute.</p>
       </div>
       <div>
@@ -867,7 +882,7 @@
         <p class="folge"><b>Für die Besetzung:</b> Wohnort und Gebietszuschnitt entscheiden mit, ob der Neue bleibt.</p>
       </div>
     </div>
-    <p class="quelle">Marktzahlen: Jobbörse der Bundesagentur für Arbeit, Umkreis 50 km um Bremen, Stand 23. November 2026 · Übrige Angaben: Einordnung aus der Besetzungspraxis</p>
+    <p class="quelle">Marktzahlen: Jobbörse der Bundesagentur für Arbeit, Umkreis 50 km um Bremen, Stand 7. Dezember 2026 · Übrige Angaben: Einordnung aus der Besetzungspraxis</p>
   </div>
 </section>
 
@@ -884,16 +899,16 @@
   <div class="wrap">
     <p class="eyebrow">Häufige Fragen</p>
     <h2 style="margin-bottom:30px">Personalberatung Vertrieb in Bremen</h2>
-    <div class="faq"><details><summary>Kommen Sie für das Briefing nach Bremen?</summary><p>Das Mandat läuft per Video und Telefon, das spart Ihnen Zeit und mir Reisekosten. Von Hamburg aus bin ich in gut einer Stunde in Bremen und komme gern vorbei, wenn Ihnen das wichtig ist.</p></details><details><summary>Suchen Sie nur in Bremen?</summary><p>Nein. Ich suche dort, wo die passenden Leute sind. Für Bremen heißt das oft: im Umland, in Hamburg und in Niedersachsen.</p></details><details><summary>Was kostet eine Personalberatung für den Vertrieb in Bremen?</summary><p>Dasselbe wie überall: 30 % des Zieljahresgehalts in drei gleichen Raten. Davor können Sie die Vakanzdiagnose für 2.500 € einzeln beauftragen. Sie wird auf die erste Rate angerechnet.</p></details></div>
+    <div class="faq"><details><summary>Finden Sie in Bremen Vertriebler, die an den Lebensmittelhandel verkaufen?</summary><p>Ja, aber selten über Anzeigen. Wer Listungen und Jahresgespräche mit dem Handel kennt, sitzt meist fest bei einem Hersteller. Solche Leute spreche ich direkt an, in Bremen, im Umland und bei Herstellern im ganzen Norden.</p></details><details><summary>Wie groß darf das Gebiet sein, wenn der Gebietsverkaufsleiter in Bremen wohnt?</summary><p>Das hängt an Kundenzahl und Besuchsrhythmus. Oldenburg und Ostfriesland sind von Bremen aus gut zu fahren, mit Osnabrück und Hamburg dazu werden die Tage lang. Den Zuschnitt prüfe ich in der Vakanzdiagnose, bevor wir suchen.</p></details><details><summary>Holen Sie auch Kandidaten aus Hamburg nach Bremen?</summary><p>Ja, wenn es passt. Ich sitze selbst in Hamburg und kenne beide Märkte. Wer pendeln soll, muss das im Gespräch ehrlich durchrechnen, sonst ist er nach einem Jahr wieder weg.</p></details></div>
   </div>
 </section>
 
 <section class="raum-eng">
   <div class="wrap">
     <p class="eyebrow">Weitere Branchen und Regionen</p>
-    <ul class="linkliste"><li><a href="/branchen/maschinenbau/">Maschinenbau</a></li><li><a href="/branchen/logistik/">Logistik und Spedition</a></li><li><a href="/branchen/elektrotechnik/">Elektrotechnik und Automatisierung</a></li><li><a href="/regionen/hamburg/">Hamburg und der Norden</a></li><li><a href="/regionen/hannover/">Hannover</a></li><li><a href="/branchen/sanitaer-heizung-klima/">Sanitär, Heizung, Klima</a></li><li><a href="/branchen/baustoffe/">Baustoffe</a></li><li><a href="/regionen/osnabrueck/">Osnabrück</a></li><li><a href="/regionen/oldenburg/">Oldenburg</a></li></ul>
+    <ul class="linkliste"><li><a href="/branchen/maschinenbau/">Maschinenbau</a></li><li><a href="/branchen/logistik/">Logistik und Spedition</a></li><li><a href="/branchen/elektrotechnik/">Elektrotechnik und Automatisierung</a></li><li><a href="/regionen/hamburg/">Hamburg und der Norden</a></li><li><a href="/regionen/hannover/">Hannover</a></li><li><a href="/branchen/sanitaer-heizung-klima/">Sanitär, Heizung, Klima</a></li><li><a href="/branchen/baustoffe/">Baustoffe</a></li><li><a href="/regionen/osnabrueck/">Osnabrück</a></li><li><a href="/regionen/oldenburg/">Oldenburg</a></li><li><a href="/regionen/kiel/">Kiel</a></li><li><a href="/regionen/braunschweig/">Braunschweig</a></li><li><a href="/branchen/medizintechnik/">Medizintechnik</a></li><li><a href="/branchen/software-mittelstand/">Software für den Mittelstand</a></li></ul>
     <p class="eyebrow" style="margin-top:26px">Werkzeuge und Wissen</p>
-    <ul class="linkliste"><li><a href="/besetzung/">So läuft eine Besetzung</a></li><li><a href="/vakanzdiagnose/">Vakanzdiagnose</a></li><li><a href="/besetzungscheck/">Besetzungscheck</a></li><li><a href="/wissen/was-kostet-eine-unbesetzte-vertriebsstelle/">Was kostet eine unbesetzte Vertriebsstelle?</a></li><li><a href="/wissen/was-kostet-ein-personalberater-fuer-den-vertrieb/">Was kostet ein Personalberater für den Vertrieb?</a></li><li><a href="/wissen/key-account-manager-finden/">Key Account Manager finden</a></li><li><a href="/wissen/vertriebsleiter-finden/">Vertriebsleiter finden</a></li><li><a href="/einarbeitung/">Einarbeitung: die ersten 90 Tage</a></li><li><a href="/wissen/fehlbesetzung-vertrieb/">Fehlbesetzung im Vertrieb vermeiden</a></li></ul>
+    <ul class="linkliste"><li><a href="/gebietsverkaufsleiter/">Headhunter Gebietsverkaufsleiter</a></li><li><a href="/vakanzdiagnose/">Vakanzdiagnose</a></li><li><a href="/wissen/besetzungsdauer-vertrieb/">Wie lange dauert eine Besetzung?</a></li><li><a href="/wissen/fehlbesetzung-vertrieb/">Fehlbesetzung im Vertrieb vermeiden</a></li><li><a href="/einarbeitung/">Einarbeitung: die ersten 90 Tage</a></li></ul>
   </div>
 </section>
 
@@ -901,7 +916,7 @@
   <div class="wrap close-cta">
     <p class="eyebrow">Der nächste Schritt</p>
     <h2>Welche Vertriebsstelle in Bremen ist bei Ihnen offen?</h2>
-    <p class="lead" style="margin-bottom:28px">Erzählen Sie mir in zwanzig Minuten, welche Rolle wie lange offen ist und wer zuletzt darauf saß. Danach wissen Sie, ob ich helfen kann.</p>
+    <p class="lead" style="margin-bottom:28px">Sagen Sie mir in zwanzig Minuten, welches Gebiet die Stelle abdeckt und warum der letzte Stelleninhaber gegangen ist. Dann wissen Sie, ob eine Suche über Bremen hinaus nötig ist.</p>
     <div class="cta-row">
       <a class="btn" href="/erstgespraech/">Erstgespräch vereinbaren</a>
       <a class="btn btn-ghost" href="/besetzungscheck/">Besetzungscheck starten</a>
@@ -937,8 +952,8 @@
   </div>
   <div class="wrap" style="padding-top:22px;margin-top:22px;border-top:1px solid rgba(231,237,243,.14);font-size:var(--fs-1);line-height:2">
     <span style="color:var(--on-navy-mute);margin-right:14px">Rollen</span><a href="/vertriebsleiter/">Vertriebsleiter</a><a href="/key-account-manager/">Key Account Manager</a><a href="/gebietsverkaufsleiter/">Gebietsverkaufsleiter</a>
-    <span style="color:var(--on-navy-mute);margin:0 14px 0 8px">Branchen</span><a href="/branchen/maschinenbau/">Maschinenbau</a><a href="/branchen/logistik/">Logistik</a><a href="/branchen/elektrotechnik/">Elektrotechnik</a><a href="/branchen/sanitaer-heizung-klima/">SHK</a><a href="/branchen/baustoffe/">Baustoffe</a>
-    <span style="color:var(--on-navy-mute);margin:0 14px 0 8px">Regionen</span><a href="/regionen/hamburg/">Hamburg</a><a href="/regionen/bremen/">Bremen</a><a href="/regionen/hannover/">Hannover</a><a href="/regionen/osnabrueck/">Osnabrück</a><a href="/regionen/oldenburg/">Oldenburg</a>
+    <span style="color:var(--on-navy-mute);margin:0 14px 0 8px">Branchen</span><a href="/branchen/maschinenbau/">Maschinenbau</a><a href="/branchen/logistik/">Logistik</a><a href="/branchen/elektrotechnik/">Elektrotechnik</a><a href="/branchen/sanitaer-heizung-klima/">SHK</a><a href="/branchen/baustoffe/">Baustoffe</a><a href="/branchen/medizintechnik/">Medizintechnik</a><a href="/branchen/software-mittelstand/">Software</a>
+    <span style="color:var(--on-navy-mute);margin:0 14px 0 8px">Regionen</span><a href="/regionen/hamburg/">Hamburg</a><a href="/regionen/bremen/">Bremen</a><a href="/regionen/hannover/">Hannover</a><a href="/regionen/osnabrueck/">Osnabrück</a><a href="/regionen/oldenburg/">Oldenburg</a><a href="/regionen/kiel/">Kiel</a><a href="/regionen/braunschweig/">Braunschweig</a>
   </div>
 </footer>
 
@@ -1096,26 +1111,26 @@
   "mainEntity": [
    {
     "@type": "Question",
-    "name": "Kommen Sie für das Briefing nach Bremen?",
+    "name": "Finden Sie in Bremen Vertriebler, die an den Lebensmittelhandel verkaufen?",
     "acceptedAnswer": {
      "@type": "Answer",
-     "text": "Das Mandat läuft per Video und Telefon, das spart Ihnen Zeit und mir Reisekosten. Von Hamburg aus bin ich in gut einer Stunde in Bremen und komme gern vorbei, wenn Ihnen das wichtig ist."
+     "text": "Ja, aber selten über Anzeigen. Wer Listungen und Jahresgespräche mit dem Handel kennt, sitzt meist fest bei einem Hersteller. Solche Leute spreche ich direkt an, in Bremen, im Umland und bei Herstellern im ganzen Norden."
     }
    },
    {
     "@type": "Question",
-    "name": "Suchen Sie nur in Bremen?",
+    "name": "Wie groß darf das Gebiet sein, wenn der Gebietsverkaufsleiter in Bremen wohnt?",
     "acceptedAnswer": {
      "@type": "Answer",
-     "text": "Nein. Ich suche dort, wo die passenden Leute sind. Für Bremen heißt das oft: im Umland, in Hamburg und in Niedersachsen."
+     "text": "Das hängt an Kundenzahl und Besuchsrhythmus. Oldenburg und Ostfriesland sind von Bremen aus gut zu fahren, mit Osnabrück und Hamburg dazu werden die Tage lang. Den Zuschnitt prüfe ich in der Vakanzdiagnose, bevor wir suchen."
     }
    },
    {
     "@type": "Question",
-    "name": "Was kostet eine Personalberatung für den Vertrieb in Bremen?",
+    "name": "Holen Sie auch Kandidaten aus Hamburg nach Bremen?",
     "acceptedAnswer": {
      "@type": "Answer",
-     "text": "Dasselbe wie überall: 30 % des Zieljahresgehalts in drei gleichen Raten. Davor können Sie die Vakanzdiagnose für 2.500 € einzeln beauftragen. Sie wird auf die erste Rate angerechnet."
+     "text": "Ja, wenn es passt. Ich sitze selbst in Hamburg und kenne beide Märkte. Wer pendeln soll, muss das im Gespräch ehrlich durchrechnen, sonst ist er nach einem Jahr wieder weg."
     }
    }
   ]
