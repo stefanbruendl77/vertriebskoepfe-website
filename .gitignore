@@ -15,3 +15,8 @@ intern/
 # Sicherungskopien bleiben lokal
 *.bak-*
 *.bak
+
+# Arbeitsdateien, die nie online gehen sollen
+Claude outputs/
+.diff_tmp
+index-kurz.html
