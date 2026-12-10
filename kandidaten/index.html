@@ -178,6 +178,15 @@
   .kd-kal{background:var(--card);border:1px solid var(--hair);border-top:4px solid var(--petrol);border-radius:8px;box-shadow:var(--shadow);padding:8px 8px 18px}
   .kd-kal .kal-slot{margin:0;max-width:none}
   .kd-kal .kd-klein{padding:0 18px}
+  .kd-termin-grid>div:first-child{position:sticky;top:110px}
+  .kd-vorb{border-top:1px solid var(--hair);padding:22px 0 4px}
+  .kd-vorb h3{margin:0 0 12px;font-size:1.15rem}
+  .kd-vorb ul{list-style:none;margin:0 0 12px;padding:0}
+  .kd-vorb li{position:relative;padding-left:22px;margin:0 0 10px;color:var(--muted)}
+  .kd-vorb li::before{content:"";position:absolute;left:0;top:.6em;width:9px;height:9px;border-radius:50%;background:var(--petrol)}
+  .kd-vorb li b{color:var(--ink)}
+  .kd-vorb p{color:var(--muted);margin:0 0 12px}
+  .kd-alt{margin:18px 0 0;font-weight:600}
 
   .kd-ablauf{padding:80px 0;background:var(--card)}
   .kd-schritte{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;counter-reset:s}
@@ -200,6 +209,7 @@
   @media (max-width:900px){
     .kd-hero{padding:28px 0 56px}
     .kd-hero-grid,.kd-termin-grid,.kd-fragen-grid{grid-template-columns:1fr;gap:36px}
+    .kd-termin-grid>div:first-child{position:static}
     .kd-karte{padding:24px 18px}
     .kd-hero-grid{display:flex;flex-direction:column;gap:0}
     .kd-links{display:contents}
@@ -1018,6 +1028,22 @@
       <h2>Sie suchen gerade aktiv? Dann lassen Sie uns sprechen.</h2>
       <p class="kd-lead">Zwanzig Minuten am Telefon. Sie erzählen, was Sie suchen und was auf keinen Fall. Danach weiß ich, bei welcher Stelle ich an Sie denke. Wenn gerade nichts passt, sage ich Ihnen das.</p>
       <ul class="kd-chips"><li>20 Minuten</li><li>Telefon oder Video</li><li>Kostenlos</li><li>Vertraulich</li></ul>
+      <div class="kd-vorb">
+        <h3>Was Sie vorbereiten</h3>
+        <ul>
+          <li><b>Ihre Gehaltsvorstellung.</b> Eine grobe Spanne reicht.</li>
+          <li><b>Ihre Kündigungsfrist.</b> Damit ich weiß, ab wann eine Stelle für Sie passt.</li>
+          <li><b>Ihr Wohnort oder Einsatzgebiet.</b> Und wie weit Sie fahren möchten.</li>
+          <li><b>Was der nächste Job bieten muss.</b> Aufgabe, Kunden, Homeoffice, Firmenwagen: alles, was Ihnen wichtig ist.</li>
+          <li><b>Firmen, die tabu sind.</b> Denen stelle ich Sie nicht vor.</li>
+        </ul>
+        <p>Einen Lebenslauf brauche ich noch nicht.</p>
+      </div>
+      <div class="kd-vorb">
+        <h3>Was danach passiert</h3>
+        <p>Sie kommen in meinen Kandidatenpool. Ihr Profil geht an kein Unternehmen ohne Ihre Zustimmung im Einzelfall. Sobald eine Stelle passt, rufe ich Sie an und nenne Ihnen die Zahlen vorher.</p>
+      </div>
+      <p class="kd-alt">Lieber erst einmal ohne Termin? <a href="#eintragen">In zwei Minuten eintragen</a>.</p>
     </div>
     <div class="kd-kal">
       <div class="kal-slot" id="kalSlot"><div class="tidycal-embed" data-path="stefanbruendl77/kandidatengespraech"></div></div>
