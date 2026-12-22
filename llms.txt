@@ -74,6 +74,8 @@ LinkedIn: https://www.linkedin.com/in/stefan-bruendl
 - https://vertriebskoepfe.de/branchen/baustoffe/ — Vertrieb bei Baustoffherstellern und im Baustoff-Fachhandel
 - https://vertriebskoepfe.de/branchen/medizintechnik/ — Vertrieb in der Medizintechnik: Klinikeinkauf, MDR, Export, Interviewfragen
 - https://vertriebskoepfe.de/branchen/software-mittelstand/ — Vertrieb von Software an den Mittelstand: Abo, Cloud, lange Abschlüsse, Interviewfragen
+- https://vertriebskoepfe.de/branchen/verpackung/ — Vertrieb in der Verpackungsindustrie: Packmittel und Maschinen, PPWR, Rohstoffklauseln, Interviewfragen
+- https://vertriebskoepfe.de/branchen/energie/ — Vertrieb in der Energiewirtschaft: Wechselmarkt, Industriebeschaffung, Solar und Speicher, Interviewfragen
 - https://vertriebskoepfe.de/regionen/hamburg/ — Personalberatung Vertrieb Hamburg
 - https://vertriebskoepfe.de/regionen/bremen/ — Personalberatung Vertrieb Bremen
 - https://vertriebskoepfe.de/regionen/hannover/ — Personalberatung Vertrieb Hannover
@@ -81,6 +83,7 @@ LinkedIn: https://www.linkedin.com/in/stefan-bruendl
 - https://vertriebskoepfe.de/regionen/oldenburg/ — Personalberatung Vertrieb Oldenburg
 - https://vertriebskoepfe.de/regionen/kiel/ — Personalberatung Vertrieb Kiel
 - https://vertriebskoepfe.de/regionen/braunschweig/ — Personalberatung Vertrieb Braunschweig
+- https://vertriebskoepfe.de/regionen/luebeck/ — Personalberatung Vertrieb Lübeck
 - https://vertriebskoepfe.de/besetzungscheck/ — kostenloser Selbsttest mit
   neun Fragen; Punktzahl und Befunde, ohne Datenübertragung
 - https://vertriebskoepfe.de/kandidaten/ — Kandidatenpool für Vertriebsrollen
