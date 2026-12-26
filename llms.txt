@@ -46,8 +46,8 @@ Shortlist, Entscheidung. Alles läuft per Video und Telefon.
 - Schriftlicher Befund aus der Vakanzdiagnose. Auch dann, wenn der
   Auftraggeber danach nicht weitermacht.
 - Wöchentliche Statusmeldung, auch in Wochen ohne Fortschritt.
-- Drei Profile mit Einschätzung und benanntem Risiko. Ergibt die Recherche
-  weniger als drei passende Profile, gibt es stattdessen einen schriftlichen
+- Zwei bis drei Profile mit Einschätzung und benanntem Risiko. Ergibt die Recherche
+  weniger als zwei passende Profile, gibt es stattdessen einen schriftlichen
   Marktbefund mit einer Empfehlung zum Anforderungsprofil.
 
 ## Nach der Unterschrift
@@ -55,8 +55,7 @@ Shortlist, Entscheidung. Alles läuft per Video und Telefon.
   Einarbeitungsbegleitung über 90 Tage ist ein eigenes Paket.
 
 ## Person
-Stefan Bründl: über 20 Jahre Vertrieb und Führung, 17 davon in der
-Personaldienstleistung, zuletzt Sales Director bei einem der größten
+Stefan Bründl: über 20 Jahre Vertrieb und Führung, zuletzt Sales Director bei einem der größten
 Personaldienstleister weltweit. Seit 2024 Beratung zu Fluktuation und
 Mitarbeiterbindung im Mittelstand (https://leadsimply.de/).
 LinkedIn: https://www.linkedin.com/in/stefan-bruendl
@@ -90,7 +89,7 @@ LinkedIn: https://www.linkedin.com/in/stefan-bruendl
 - https://vertriebskoepfe.de/verguetungsrechner/ — Drei-Szenarien-Rechner Vertriebsvergütung: Jahresgehalt im schwachen Jahr, im Plan und im Ausreißer-Jahr, Provisionsmodell gegen Zielgehalt, läuft im Browser
 - https://vertriebskoepfe.de/downloads/ — Vakanzrechner, Arbeitsblatt zur Vakanzrechnung (PDF) Scorecard für Vertriebspositionen (PDF) und Broschüre (PDF)
 - https://vertriebskoepfe.de/downloads/scorecard/ — Scorecard für Vertriebspositionen: Vorlage mit Beispiel, Interviewfragen, Referenzcheck und Kandidatenvergleich (PDF, 9 Seiten)
-- https://vertriebskoepfe.de/downloads/broschuere/ — Broschüre „Personalberatung für den Vertrieb“: Ablauf, Vakanzdiagnose, Honorar, Begleitung nach der Unterschrift (PDF, 7 Seiten)
+- https://vertriebskoepfe.de/downloads/broschuere/ — Broschüre „Personalberatung für den Vertrieb“: Ablauf, Vakanzdiagnose, Honorar, Begleitung nach der Unterschrift (PDF, 8 Seiten)
 - https://vertriebskoepfe.de/presse/ — Kurzprofile, Themen, Auftritte, Bildmaterial
 - https://vertriebskoepfe.de/wissen/ — Fachbeiträge zur offenen Vertriebsstelle
 - https://vertriebskoepfe.de/wissen/was-kostet-eine-unbesetzte-vertriebsstelle/ — Kosten einer Vakanz im Vertrieb: Formel, Rechenbeispiel, Faktoren außerhalb der Rechnung
