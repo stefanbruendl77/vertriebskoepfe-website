@@ -75,7 +75,7 @@ LinkedIn: https://www.linkedin.com/in/stefan-bruendl
 - https://vertriebskoepfe.de/branchen/software-mittelstand/ — Vertrieb von Software an den Mittelstand: Abo, Cloud, lange Abschlüsse, Interviewfragen
 - https://vertriebskoepfe.de/branchen/verpackung/ — Vertrieb in der Verpackungsindustrie: Packmittel und Maschinen, PPWR, Rohstoffklauseln, Interviewfragen
 - https://vertriebskoepfe.de/branchen/energie/ — Vertrieb in der Energiewirtschaft: Wechselmarkt, Industriebeschaffung, Solar und Speicher, Interviewfragen
-- https://vertriebskoepfe.de/regionen/ — Regionen-Übersicht: offene Vertriebsstellen in Nord, West, Ost, Süd und Mitte
+- https://vertriebskoepfe.de/regionen/ — Vertriebsmarkt Deutschland: offene Vertriebsstellen für 57 Städte in fünf Gebieten (Nord, West, Mitte, Ost, Süd), getrennt nach Key Account Manager, Außendienst und Vertriebsleiter, monatlich aus der Jobbörse der Bundesagentur. Daten als JSON: https://vertriebskoepfe.de/regionen/daten/2026-12.json
 - https://vertriebskoepfe.de/regionen/hamburg/ — Personalberatung Vertrieb Hamburg
 - https://vertriebskoepfe.de/regionen/bremen/ — Personalberatung Vertrieb Bremen
 - https://vertriebskoepfe.de/regionen/hannover/ — Personalberatung Vertrieb Hannover
